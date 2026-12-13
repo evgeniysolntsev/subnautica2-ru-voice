@@ -11,9 +11,12 @@
 
 ## Скачать
 
-Скачайте архив **`Subnautica2_RU_Voice_F5TTS.zip`** (~1.05 ГБ):
+В папке доступны две версии архива (выберите нужную):
 
-👉 **[Скачать с Google Диска (`Subnautica2_RU_Voice_F5TTS.zip`, ~1.05 ГБ)](https://drive.google.com/drive/folders/1xtnhvJfP4v6qYLg98Pvh-27-P1mi1Cwt?usp=sharing)**
+- **Обычная скорость (`1.0x`):** `Subnautica2_RU_Voice_F5TTS.zip` (~1.05 ГБ)
+- **Ускоренная (`1.20x`, бодрее темп речи с сохранением голоса):** `Subnautica2_RU_Voice_F5TTS_1.20x.zip` (~967 МБ)
+
+👉 **[Открыть папку с архивами на Google Диске](https://drive.google.com/drive/folders/1xtnhvJfP4v6qYLg98Pvh-27-P1mi1Cwt?usp=sharing)**
 
 *(Страница релиза: [Releases v1.0](https://github.com/evgeniysolntsev/subnautica2-ru-voice/releases/latest))*
 
@@ -37,7 +40,7 @@
 ## Установка
 
 ### Способ 1: Автоматическая установка (рекомендуется)
-1. **Полностью распакуйте** архив `Subnautica2_RU_Voice_F5TTS.zip` в любую папку (не запускайте скрипты из окна архиватора).
+1. **Полностью распакуйте** выбранный архив (`Subnautica2_RU_Voice_F5TTS.zip` или `Subnautica2_RU_Voice_F5TTS_1.20x.zip`) в любую папку (не запускайте скрипты из окна архиватора).
 2. Запустите **`install.bat`**.
 3. Скрипт автоматически найдёт папку `Subnautica 2` в Steam (или попросит указать путь к игре), сохранит резервные копии оригинальных английских файлов в `backup_en\` и установит озвучку.
 4. Перезапустите **Subnautica 2**, если игра была открыта.
