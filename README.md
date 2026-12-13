@@ -11,9 +11,11 @@
 
 ## Скачать
 
-Скачайте архив **`Subnautica2_RU_Voice_F5TTS.zip`** (~1.05 ГБ) со страницы релизов:
+Скачайте архив **`Subnautica2_RU_Voice_F5TTS.zip`** (~1.05 ГБ):
 
-👉 **[Перейти к последнему релизу (Releases)](https://github.com/evgeniysolntsev/subnautica2-ru-voice/releases/latest)**
+👉 **[Скачать с Google Диска (`Subnautica2_RU_Voice_F5TTS.zip`, ~1.05 ГБ)](https://drive.google.com/drive/folders/1xtnhvJfP4v6qYLg98Pvh-27-P1mi1Cwt?usp=sharing)**
+
+*(Страница релиза: [Releases v1.0](https://github.com/evgeniysolntsev/subnautica2-ru-voice/releases/latest))*
 
 ---
 
